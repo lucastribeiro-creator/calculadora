@@ -7,3 +7,5 @@ def soma (n1,n2):
 
 print(saudacao('lucas')
 
+def despedida(nome):
+    return f"Até mais, {nome}!"
